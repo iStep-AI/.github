@@ -29,6 +29,13 @@ We run our own company the same way: a crew of AI agents does the building, test
 | ☁️ **[cloudflare-private-site](https://github.com/macman321/cloudflare-private-site)** · **[cf-dns-tunnels-skill](https://github.com/macman321/cf-dns-tunnels-skill)** | A private website on Cloudflare in five minutes, and an agent skill for DNS and tunnels. |
 | ✨ **[lift-flow](https://github.com/macman321/lift-flow)** | Drag-to-sort cards with spring motion, Undo and charts that morph instead of jumping. |
 | 📚 **[awesome-openclaw](https://github.com/macman321/awesome-openclaw)** | A curated list of the best OpenClaw projects, skills and guides. |
+| 🧾 **[tax-planner](https://github.com/iStep-AI/tax-planner)** | See your tax refund before you file. A free Claude and OpenClaw skill: drop in last year's return, get an interactive 2026 federal and state estimator. |
+| 🔌 **[claude-plugins](https://github.com/iStep-AI/claude-plugins)** | The iStep plugin marketplace for Claude: Idea Lab plus the plugins below, one install. |
+| 💸 **[spend-watchdog](https://github.com/iStep-AI/spend-watchdog)** | Finds where your AI coding agent wastes money: cost by model and day, plus loops, retried errors and cache misses. |
+| 🔐 **[secret-guard](https://github.com/iStep-AI/secret-guard)** | Keeps API keys, tokens and passwords out of your agent's memory files. Moves them to your OS secret store and leaves a pointer. |
+| ✅ **[prove-it](https://github.com/iStep-AI/prove-it)** | Your coding agent can't say done until it shows proof: real tests, the live page on phone, tablet and desktop. |
+| 🧭 **[crew-manager](https://github.com/iStep-AI/crew-manager)** | Run several AI agents like a small company: a task ledger, a daily sweep and a brief linter. |
+| 🪙 **[pcb-art](https://github.com/iStep-AI/pcb-art)** | Turn any logo into circuit-board art you can order: Gerbers, previews, fab settings and a design-rule check. |
 
 ## How we build
 
